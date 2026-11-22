@@ -1,0 +1,31 @@
+{
+  "name": "io-spoke",
+  "displayName": "IO Spoke",
+  "version": "1.0.0",
+  "description": "Prepare for customer calls, find accounts needing attention, and review slipping commitments using your workspace's read-only IO Spoke tools.",
+  "author": {
+    "name": "Mojigake",
+    "email": "support@iospoke.com",
+    "url": "https://iospoke.com"
+  },
+  "homepage": "https://iospoke.com",
+  "license": "LicenseRef-Proprietary",
+  "keywords": [
+    "customer-success",
+    "account-management",
+    "customer-support"
+  ],
+  "userConfig": {
+    "access_token": {
+      "type": "string",
+      "title": "IO Spoke assistant credential",
+      "description": "Create a read-only credential in IO Spoke Settings \u2192 AI assistants. Enter its iomcp_ value without the Bearer prefix. This grants the issuing account's workspace access; sharing the connector shares that access. It expires after 7 or 30 days and can be revoked in IO Spoke.",
+      "required": true,
+      "sensitive": true
+    }
+  },
+  "icon": "./.claude-plugin/icon.png",
+  "privacyPolicyUrl": "https://iospoke.com/privacy",
+  "termsOfServiceUrl": "https://iospoke.com/terms",
+  "supportUrl": "https://iospoke.com/contact"
+}
