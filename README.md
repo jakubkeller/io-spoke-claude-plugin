@@ -2,6 +2,14 @@
 
 Prepare for customer conversations with recorded account context and source-backed talking points. Find accounts needing attention, review upcoming or overdue commitments, and open the relevant Rescue Room without searching across separate systems.
 
+## Install in Claude Code
+
+```text
+/plugin install io-spoke --marketplace jakubkeller/io-spoke-claude-plugin
+```
+
+This installs directly from the public source repository. It does not mean Anthropic has approved a directory listing. Installation alone does not authorize workspace access.
+
 ## Setup and platform support
 
 An IO Spoke account with active workspace access is required. In IO Spoke, open Settings → AI assistants. An owner or administrator creates a read-only credential after reviewing the data-access disclosures. When this plugin asks for the credential, enter the `iomcp_` value without adding `Bearer`. Never paste it into a conversation, repository, issue, or support message.
