@@ -25,7 +25,7 @@ The plugin connects only to `https://app.iospoke.com/api/mcp`. Selected workspac
 
 A shared organization connector can expose the issuing account's workspace access to everyone enabled on that connector. Revocation stops later requests but cannot erase information already returned to an assistant. Credentials expire after 7 or 30 days. Revoke or replace them in IO Spoke Settings → AI assistants. Do not provide a normal IO Spoke login token or an AI-provider key.
 
-Privacy policy: https://iospoke.com/privacy
+Plugin privacy notice: [PRIVACY.md](PRIVACY.md)
 
 Service terms: https://iospoke.com/terms
 
