@@ -2,6 +2,10 @@
 
 Prepare for customer conversations with recorded account context and source-backed talking points. Find accounts needing attention, review upcoming or overdue commitments, and open the relevant Rescue Room without searching across separate systems.
 
+## Another AI model writes part of the answer
+
+When you ask for a call briefing, IO Spoke sends redacted excerpts of that case's saved evidence to **Quorra**, an AI model run by **Mojigake LLC**, the company that operates IO Spoke. Quorra's readings write the briefing: which points come first, what to handle carefully and which questions to ask. The other three tools only return saved records and send nothing to a model.
+
 ## Install in Claude Code
 
 ```text
@@ -19,7 +23,7 @@ This package currently uses Claude Code's sensitive `userConfig` input. It is va
 ## Workflows
 
 - **Account attention:** review active accounts, grouped by currency and ordered by recorded annual account value. Account value is not predicted loss.
-- **Call preparation:** review commitments, recorded owners, proposed next steps, source citations and points to clarify before a customer call.
+- **Call preparation:** review commitments, recorded owners, proposed next steps, source citations and points to clarify before a customer call. The briefing's points are written by Quorra, another AI model (see above).
 - **Slipping commitments:** distinguish recorded overdue commitments from upcoming deadlines and missing-date gaps.
 - **Rescue Room review:** read a concise case summary and follow its authenticated IO Spoke link.
 
@@ -27,9 +31,9 @@ These workflows use only the four tools exposed by the IO Spoke MCP server. They
 
 ## Privacy and processing
 
-The plugin connects only to `https://app.iospoke.com/api/mcp`. Selected workspace account facts, commitments, recorded owners, proposed next steps and source-backed quotes returned by the server become available to the assistant hosting this plugin. Private customer learning/preferences, raw internal notes, customer email fields and source URLs are excluded from these tool projections. Quoted business evidence may still contain sensitive information: grant access only to an assistant and organization you trust.
+The plugin itself connects only to `https://app.iospoke.com/api/mcp`. Selected workspace account facts, commitments, recorded owners, proposed next steps and source-backed quotes returned by the server become available to the assistant hosting this plugin. Private customer learning/preferences, raw internal notes, customer email fields and source URLs are excluded from these tool projections. Quoted business evidence may still contain sensitive information: grant access only to an assistant and organization you trust.
 
-`brief_me` explicitly invokes IO Spoke's AI provider using minimized saved evidence and may incur processing costs. Listing tools or accounts does not invoke briefing inference. The plugin contains no executable hooks, local server, telemetry or background job, and it does not inspect local files or environment credentials. The host stores the configured secret according to its sensitive-configuration mechanism; IO Spoke stores a hash for verification, not a recoverable copy.
+`brief_me` is the one tool that uses a model: IO Spoke sends minimized, redacted excerpts of saved evidence to Quorra, an AI model run by Mojigake LLC, and Quorra's readings write the briefing. This may incur processing costs. Listing tools or accounts does not call any model. The plugin contains no executable hooks, local server, telemetry or background job, and it does not inspect local files or environment credentials. The host stores the configured secret according to its sensitive-configuration mechanism; IO Spoke stores a hash for verification, not a recoverable copy.
 
 A shared organization connector can expose the issuing account's workspace access to everyone enabled on that connector. Revocation stops later requests but cannot erase information already returned to an assistant. Credentials expire after 7 or 30 days. Revoke or replace them in IO Spoke Settings → AI assistants. Do not provide a normal IO Spoke login token or an AI-provider key.
 

@@ -1,6 +1,6 @@
 # IO Spoke Claude plugin privacy notice
 
-Updated November 21, 2026. This notice covers the IO Spoke Claude plugin and its read-only MCP connection. IO Spoke is operated by Mojigake LLC. Contact support@iospoke.com for privacy questions or requests. This notice describes the plugin's current processing; it does not replace the IO Spoke service's applicable agreements or finalize the draft terms for the wider service.
+Updated December 7, 2026. This notice covers the IO Spoke Claude plugin and its read-only MCP connection. IO Spoke is operated by Mojigake LLC. Contact support@iospoke.com for privacy questions or requests. This notice describes the plugin's current processing; it does not replace the IO Spoke service's applicable agreements or finalize the draft terms for the wider service.
 
 ## Information accessed and purpose
 
@@ -12,7 +12,7 @@ The tool projections exclude raw internal notes, private customer learning/prefe
 
 The declared connector is https://app.iospoke.com/api/mcp. Returned information is sent to the Claude environment where you invoke the plugin, subject to that environment's access and retention settings. If an organization shares a connection, people enabled on it may receive the issuing account's workspace information; it is not individual Claude-user authorization.
 
-The brief_me tool additionally sends minimized, redacted excerpts of saved evidence to IO Spoke's configured AI processing provider to generate source-backed talking points. This may incur processing costs. Other tools do not invoke briefing generation. The plugin's skills make no direct calls to separate services. Underlying hosting and AI processors support the IO Spoke service; this notice does not claim that their retention settings are identical to IO Spoke's. The wider service provider disclosures are available at https://iospoke.com/subprocessors and remain subject to the status stated there.
+The brief_me tool additionally sends minimized, redacted excerpts of saved evidence to Quorra, an AI model run by Mojigake LLC (the company that operates IO Spoke), whose readings write the briefing's points and suggested questions. This may incur processing costs. Other tools do not call any model. The plugin's skills make no direct calls to separate services. Underlying hosting and AI processors support the IO Spoke service; this notice does not claim that their retention settings are identical to IO Spoke's. The wider service provider disclosures are available at https://iospoke.com/subprocessors and remain subject to the status stated there.
 
 ## Storage and retention
 
