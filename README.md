@@ -16,9 +16,13 @@ This installs directly from the public source repository. It does not mean Anthr
 
 ## Setup and platform support
 
-An IO Spoke account with active workspace access is required. In IO Spoke, open Settings → AI assistants. An owner or administrator creates a read-only credential after reviewing the data-access disclosures. When this plugin asks for the credential, enter the `iomcp_` value without adding `Bearer`. Never paste it into a conversation, repository, issue, or support message.
+An IO Spoke account with active workspace access is required. There is nothing to paste and no key to create.
 
-This package currently uses Claude Code's sensitive `userConfig` input. It is validated for that configuration format; it is not a claim of verified installation or account access. Cowork does not prompt for a required option without a default. Do not advertise this credential flow as working across all Claude surfaces. A broader directory connector requires an approved authentication configuration, including OAuth or confirmed eligibility for Anthropic's limited fixed-header beta.
+The first time Claude uses an IO Spoke tool, it opens IO Spoke's approval page in your browser. Sign in with your own IO Spoke account, check which assistant is asking and for which workspace, and choose **Allow**. Only a workspace owner or administrator can allow it.
+
+Access lasts 30 days, after which the assistant asks again. End it at any time in IO Spoke under Settings → AI assistants, where every connection is listed with the name of the assistant that asked for it.
+
+This is the standard sign-in for MCP servers (OAuth 2.1 with a code challenge): the assistant registers itself, IO Spoke shows you the request, and the assistant receives a short-lived access token that it renews. Each person signs in with their own account, so a connection never carries one person's access to everyone who uses the assistant. It was verified with Claude Code and with the official MCP client toolkit. Assistants that cannot open a browser can still use a read-only credential created in IO Spoke under Settings → AI assistants.
 
 ## Workflows
 
@@ -33,9 +37,9 @@ These workflows use only the four tools exposed by the IO Spoke MCP server. They
 
 The plugin itself connects only to `https://app.iospoke.com/api/mcp`. Selected workspace account facts, commitments, recorded owners, proposed next steps and source-backed quotes returned by the server become available to the assistant hosting this plugin. Private customer learning/preferences, raw internal notes, customer email fields and source URLs are excluded from these tool projections. Quoted business evidence may still contain sensitive information: grant access only to an assistant and organization you trust.
 
-`brief_me` is the one tool that uses a model: IO Spoke sends minimized, redacted excerpts of saved evidence to Quorra, an AI model run by Mojigake LLC, and Quorra's readings write the briefing. This may incur processing costs. Listing tools or accounts does not call any model. The plugin contains no executable hooks, local server, telemetry or background job, and it does not inspect local files or environment credentials. The host stores the configured secret according to its sensitive-configuration mechanism; IO Spoke stores a hash for verification, not a recoverable copy.
+`brief_me` is the one tool that uses a model: IO Spoke sends minimized, redacted excerpts of saved evidence to Quorra, an AI model run by Mojigake LLC, and Quorra's readings write the briefing. This may incur processing costs. Listing tools or accounts does not call any model. The plugin contains no executable hooks, local server, telemetry or background job, and it does not inspect local files or environment credentials. IO Spoke stores a hash of each sign-in token for verification, not a recoverable copy, and records which person allowed which assistant and when.
 
-A shared organization connector can expose the issuing account's workspace access to everyone enabled on that connector. Revocation stops later requests but cannot erase information already returned to an assistant. Credentials expire after 7 or 30 days. Revoke or replace them in IO Spoke Settings → AI assistants. Do not provide a normal IO Spoke login token or an AI-provider key.
+A sign-in belongs to the person who allowed it. Revoking it stops later requests but cannot erase information already returned to an assistant. Sign-ins last 30 days. Revoke them in IO Spoke Settings → AI assistants. The plugin never asks for an IO Spoke password, a sign-in token or an AI-provider key.
 
 Plugin privacy notice: [PRIVACY.md](PRIVACY.md)
 

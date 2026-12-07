@@ -2,10 +2,7 @@
   "mcpServers": {
     "io-spoke": {
       "type": "http",
-      "url": "https://app.iospoke.com/api/mcp",
-      "headers": {
-        "Authorization": "Bearer ${user_config.access_token}"
-      }
+      "url": "https://app.iospoke.com/api/mcp"
     }
   }
 }

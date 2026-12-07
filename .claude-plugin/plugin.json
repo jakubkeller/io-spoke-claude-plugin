@@ -1,7 +1,7 @@
 {
   "name": "io-spoke",
   "displayName": "IO Spoke",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "description": "Prepare for customer calls, find accounts needing attention, and review slipping commitments using your workspace's read-only IO Spoke tools. Call briefings are written from readings by Quorra, an AI model run by Mojigake LLC.",
   "author": {
     "name": "Mojigake",
@@ -15,15 +15,6 @@
     "account-management",
     "customer-support"
   ],
-  "userConfig": {
-    "access_token": {
-      "type": "string",
-      "title": "IO Spoke assistant credential",
-      "description": "Create a read-only credential in IO Spoke Settings → AI assistants. Enter its iomcp_ value without the Bearer prefix. This grants the issuing account's workspace access; sharing the connector shares that access. It expires after 7 or 30 days and can be revoked in IO Spoke.",
-      "required": true,
-      "sensitive": true
-    }
-  },
   "icon": "./.claude-plugin/icon.png",
   "privacyPolicyUrl": "https://github.com/jakubkeller/io-spoke-claude-plugin/blob/main/PRIVACY.md",
   "termsOfServiceUrl": "https://iospoke.com/terms",
