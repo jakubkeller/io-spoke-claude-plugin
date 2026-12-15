@@ -1,6 +1,6 @@
 # IO Spoke Claude plugin privacy notice
 
-Updated December 7, 2026. This notice covers the IO Spoke Claude plugin and its read-only MCP connection. IO Spoke is operated by Mojigake LLC. Contact IO Spoke support through the contact page on the IO Spoke website for privacy questions or requests. This notice describes the plugin's current processing; it does not replace the IO Spoke service's applicable agreements or finalize the draft terms for the wider service.
+Last revised December 15, 2026. This notice covers the IO Spoke Claude plugin and its read-only MCP connection. IO Spoke is operated by Mojigake LLC. Contact IO Spoke support through the contact page on the IO Spoke website for privacy questions or requests. This notice describes the plugin's current processing; it does not replace the IO Spoke service's applicable agreements or finalize the draft terms for the wider service.
 
 ## Information accessed and purpose
 
@@ -10,7 +10,7 @@ The tool projections exclude raw internal notes, private customer learning/prefe
 
 ## How access is given
 
-The plugin's IO Spoke connection uses the standard sign-in for connected Claude tools. The assistant registers itself with IO Spoke and sends the person to IO Spoke's approval page. A workspace owner or administrator signs in with their own IO Spoke account and chooses Allow or Decline. IO Spoke then returns the person to the Claude app they started from.
+The plugin's IO Spoke connection uses the standard sign-in for connected Claude tools. The assistant asks IO Spoke for approval and sends the person to IO Spoke's approval page. A workspace owner or administrator signs in with their own IO Spoke account and chooses Allow or Decline. IO Spoke then returns the person to the Claude app they started from.
 
 IO Spoke issues a one-hour sign-in and a renewal code, both stored by IO Spoke only as hashes. The renewal code is replaced each time it is used, and a replaced code presented again later ends the whole sign-in. A sign-in lasts 30 days. It authorizes the account of the person who allowed it and is not shared with other people.
 
@@ -22,11 +22,11 @@ The brief_me tool additionally sends minimized, redacted excerpts of saved evide
 
 ## Storage and retention
 
-The MCP adapter does not save full Claude conversations or generated tool responses as conversation records. Existing workspace records and saved evidence remain stored by the underlying IO Spoke service; reading them does not delete them or create a new retention deadline.
+IO Spoke's connector does not save full Claude conversations or generated tool responses as conversation records. Existing workspace records and saved evidence remain stored by the underlying IO Spoke service; reading them does not delete them or create a new retention deadline.
 
 Operational/security logs can include request method, sanitized request path, network address and response status. The request logger does not intentionally record sign-in headers or request/response bodies. Production application logs rotate by size (10 MB per file, three files), rather than a guaranteed elapsed-time deletion deadline. We therefore do not promise deletion of operational metadata within 30 days. The directory retention category is Longer. Assistant-host and AI-provider retention are separate; this notice does not promise zero retention by those services.
 
-Connection and audit records support access control and security: IO Spoke records which person allowed which assistant, for which workspace, and when. A sign-in ending is not a promise that related records are deleted at the same time. The plugin runs nothing on your computer, has no telemetry or background jobs, and does not read your local files.
+Connection and audit records support access control and security: IO Spoke records which person allowed which assistant, for which workspace, and when. A sign-in ending is not a promise that related records are deleted at the same time. The plugin has no telemetry or background jobs and does not read your local files.
 
 ## Access, revocation and requests
 
