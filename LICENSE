@@ -1,17 +1,6 @@
-IO Spoke Plugin Distribution License
-
 Copyright (c) 2026 Mojigake LLC. All rights reserved.
 
-Mojigake LLC grants a nonexclusive permission to use this plugin package with
-an authorized IO Spoke account, and to reproduce and distribute unmodified
-copies of this package through Claude plugin directories. Copies must retain
-this notice.
-
-This permission covers only the files in this plugin package. It grants no
-license to IO Spoke application or backend source, customer information or
-trademarks, and no right to bypass IO Spoke sign-in, permissions or service
-access requirements. All rights not expressly granted are reserved. This is a
-limited proprietary permission, not an open-source license.
-
-Access to the IO Spoke service is governed by the applicable service agreement;
-this package does not replace that agreement.
+You may use these plugin files with an IO Spoke account and share unmodified
+copies that keep this notice. No other rights are granted, including any rights
+to the IO Spoke service, its source code or its trademarks. Use of the IO Spoke
+service is governed by its own service agreement.
