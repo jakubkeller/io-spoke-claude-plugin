@@ -1,7 +1,7 @@
 {
   "name": "io-spoke",
   "displayName": "IO Spoke",
-  "version": "1.0.7",
+  "version": "1.0.8",
   "description": "Prepare for customer calls, find accounts needing attention, and review slipping commitments with read-only IO Spoke tools. Call briefings are written from readings by Quorra, an AI model run by Mojigake LLC.",
   "author": {
     "name": "Mojigake",
@@ -15,7 +15,7 @@
     "customer-support"
   ],
   "icon": "./.claude-plugin/icon.png",
-  "privacyPolicyUrl": "https://github.com/jakubkeller/io-spoke-claude-plugin/blob/main/PRIVACY.md",
+  "privacyPolicyUrl": "https://github.com/jakubkeller/io-spoke-claude-plugin/blob/privacy/PRIVACY.md",
   "termsOfServiceUrl": "https://iospoke.com/terms",
   "supportUrl": "https://iospoke.com/contact",
   "repository": "https://github.com/jakubkeller/io-spoke-claude-plugin",

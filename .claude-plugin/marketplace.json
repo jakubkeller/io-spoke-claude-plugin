@@ -8,7 +8,7 @@
       "name": "io-spoke",
       "source": "./",
       "description": "Review account attention, prepare for customer calls and inspect commitments with read-only IO Spoke tools. Call briefings are written from readings by Quorra, an AI model run by Mojigake LLC.",
-      "version": "1.0.7"
+      "version": "1.0.8"
     }
   ],
   "metadata": {

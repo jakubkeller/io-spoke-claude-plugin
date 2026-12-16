@@ -27,7 +27,7 @@ The call briefing is the only feature that uses a model, as described above. The
 
 Ending a connection stops later requests but cannot erase information already returned to an assistant.
 
-- [Plugin privacy notice](PRIVACY.md)
+- [Plugin privacy notice](https://github.com/jakubkeller/io-spoke-claude-plugin/blob/privacy/PRIVACY.md)
 - [IO Spoke terms](https://iospoke.com/terms)
 - Support: the contact page on the IO Spoke website
 
