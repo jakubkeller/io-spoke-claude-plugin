@@ -1,6 +1,6 @@
 # IO Spoke Claude plugin privacy notice
 
-Last revised December 16, 2026. This notice covers the IO Spoke Claude plugin and its read-only connection to IO Spoke. IO Spoke is operated by Mojigake LLC. For privacy questions or requests, contact support@iospoke.com. The IO Spoke service as a whole is governed by the IO Spoke terms published on the IO Spoke website.
+Last revised December 16, 2026. This notice covers the IO Spoke Claude plugin and its read-only connection to IO Spoke. IO Spoke is operated by Mojigake LLC. For privacy questions or requests, use the contact page on the IO Spoke website. The IO Spoke service as a whole is governed by the IO Spoke terms published on the IO Spoke website.
 
 ## Information accessed and purpose
 
@@ -28,4 +28,4 @@ Security logs record the request type, a cleaned request path, network address a
 
 The person who approved a connection, or another workspace owner or administrator, can end it at any time on IO Spoke's AI assistants page, where every connection is listed. Approvals also end on their own after 30 days. Ending access stops future requests; it cannot erase information already returned to an assistant or its users.
 
-For access, correction or deletion requests, email support@iospoke.com. Please do not include sign-in details or unnecessary customer information. We verify identity and workspace authority before acting. The plugin is intended for adult business users.
+For access, correction or deletion requests, use the contact page on the IO Spoke website. Please do not include sign-in details or unnecessary customer information. We verify identity and workspace authority before acting. The plugin is intended for adult business users.

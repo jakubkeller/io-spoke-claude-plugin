@@ -1,15 +1,14 @@
 {
   "name": "io-spoke-plugins",
   "owner": {
-    "name": "Mojigake LLC",
-    "email": "support@iospoke.com"
+    "name": "Mojigake LLC"
   },
   "plugins": [
     {
       "name": "io-spoke",
       "source": "./",
       "description": "Review account attention, prepare for customer calls and inspect commitments with read-only IO Spoke tools. Call briefings are written from readings by Quorra, an AI model run by Mojigake LLC.",
-      "version": "1.0.6"
+      "version": "1.0.7"
     }
   ],
   "metadata": {

@@ -29,7 +29,7 @@ Ending a connection stops later requests but cannot erase information already re
 
 - [Plugin privacy notice](PRIVACY.md)
 - [IO Spoke terms](https://iospoke.com/terms)
-- Support: support@iospoke.com
+- Support: the contact page on the IO Spoke website
 
 ## License
 
